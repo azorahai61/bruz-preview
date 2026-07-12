@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bruz — Polished (Version B)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&display=swap" rel="stylesheet">
+<link href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css">
+<style>
+  .hub{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:72px 0}
+  .hub__list{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));margin-top:38px}
+  .hub__link{display:block;background:var(--ink-2);border:1px solid var(--line-dark);
+    border-radius:var(--r);padding:22px;transition:border-color .15s}
+  .hub__link:hover{border-color:var(--gold)}
+  .hub__link b{font-weight:600;font-size:18px;color:var(--white)}
+  .hub__link span{display:block;color:var(--text-on-dark-muted);font-size:13.5px;margin-top:4px}
+</style>
+</head>
+<body>
+<div class="vbar">Version B — Polished. <a href="../index.html">‹ Compare versions</a></div>
+<div class="container hub">
+  <div>
+    <a href="home.html" class="wordmark" style="font-size:27px">bruz<span class="dot">.</span></a>
+    <div class="display" style="font-size:clamp(30px,5vw,52px);margin-top:22px">Polished preview</div>
+    <p class="lead muted-d" style="max-width:60ch;margin-top:16px">The upgraded execution — same copy and direction, stronger craft. Placeholders (images, review text) are intentional; real photos and Amazon reviews get added later in Shopify.</p>
+
+    <div class="hub__list">
+      <a class="hub__link" href="home.html"><b>Homepage</b><span>All 7 sections</span></a>
+      <a class="hub__link" href="product-toothbrush.html"><b>Sonic Toothbrush</b><span>Product page</span></a>
+      <a class="hub__link" href="product-brushheads.html"><b>Brush Head 3-Pack</b><span>Product page</span></a>
+      <a class="hub__link" href="collections.html"><b>Collections</b><span>All products</span></a>
+      <a class="hub__link" href="about.html"><b>About</b><span>Brand story</span></a>
+      <a class="hub__link" href="faq.html"><b>FAQ</b><span>10 questions</span></a>
+    </div>
+  </div>
+</div>
+</body>
+</html>

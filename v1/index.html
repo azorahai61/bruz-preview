@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bruz — Design Preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&display=swap" rel="stylesheet">
+<link href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css">
+<style>
+  .hub{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:64px 0}
+  .hub__title{font-family:var(--serif);font-weight:600;font-size:44px;margin-bottom:6px}
+  .hub__list{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));margin-top:36px}
+  .hub__link{display:block;background:#151311;border:1px solid rgba(255,255,255,.08);
+    border-radius:var(--radius);padding:22px;transition:border-color .15s}
+  .hub__link:hover{border-color:var(--gold)}
+  .hub__link b{font-weight:600;font-size:18px}
+  .hub__link span{display:block;color:var(--text-on-dark-muted);font-size:14px;margin-top:4px}
+  .hub__note{color:var(--text-on-dark-muted);margin-top:40px;font-size:14px;max-width:60ch}
+</style>
+</head>
+<body>
+<div style="background:#2a2723;color:#B5B0A6;font-size:12.5px;text-align:center;padding:8px 14px;border-bottom:1px solid rgba(255,255,255,.08)">Version A — Original. <a href="../index.html" style="color:#D4B98A;text-decoration:underline">‹ Compare versions</a></div>
+<div class="container hub">
+  <div>
+    <div class="nav__logo" style="font-size:26px;margin-bottom:24px">bruz</div>
+    <div class="hub__title">Original preview</div>
+    <p class="on-dark-muted body">The first-pass build — faithful to the Copy Deck &amp; Design Spec, but a plain skeleton. Compare it against the polished version. Not connected to Shopify; resize to phone width to check mobile.</p>
+
+    <div class="hub__list">
+      <a class="hub__link" href="home.html"><b>Homepage</b><span>All 7 sections</span></a>
+      <a class="hub__link" href="product-toothbrush.html"><b>Sonic Toothbrush</b><span>Product page</span></a>
+      <a class="hub__link" href="product-brushheads.html"><b>Brush Head 3-Pack</b><span>Product page</span></a>
+      <a class="hub__link" href="collections.html"><b>Collections</b><span>All products</span></a>
+      <a class="hub__link" href="about.html"><b>About</b><span>Brand story</span></a>
+      <a class="hub__link" href="faq.html"><b>FAQ</b><span>10 questions</span></a>
+    </div>
+
+    <p class="hub__note">Placeholders in square brackets (images, review text) are intentional — real photos and Amazon reviews get dropped in later, in Shopify, by you and Suhani.</p>
+  </div>
+</div>
+</body>
+</html>
