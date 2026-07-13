@@ -3,72 +3,81 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Bruz Website — Design Review (A / B)</title>
+<title>Bruz Website — Design Review</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&display=swap" rel="stylesheet">
-<link href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-  :root{--ink:#1F1D1B;--ink2:#26231F;--cream:#F4EDE0;--gold:#C4A26E;--gold-soft:#D4B98A;
-    --muted:#B5B0A6;--line:rgba(250,250,248,.12);--serif:'Fraunces',Georgia,serif;
-    --sans:'Switzer',-apple-system,sans-serif}
+  :root{--ink:#0B0B0A;--white:#FFFFFF;--amber:#C4A26E;--grey:#6B6862;--hair:#E5E3DE;--panel:#F6F5F2;
+    --sans:'Inter',-apple-system,sans-serif}
   *{margin:0;padding:0;box-sizing:border-box}
-  body{font-family:var(--sans);background:radial-gradient(70% 55% at 82% 8%,rgba(196,162,110,.10),transparent 60%),var(--ink);
-    color:#FAFAF8;-webkit-font-smoothing:antialiased;min-height:100vh;display:flex;flex-direction:column;
-    justify-content:center;padding:56px clamp(20px,5vw,56px);line-height:1.6}
-  .wrap{max-width:1000px;margin:0 auto;width:100%}
-  .mark{font-weight:700;font-size:26px;letter-spacing:-.03em}
-  .mark .d{color:var(--gold)}
-  .eyebrow{font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);
-    margin-top:34px;display:inline-flex;align-items:center;gap:10px}
-  .eyebrow::before{content:"";width:22px;height:1px;background:var(--gold)}
-  h1{font-family:var(--serif);font-weight:600;font-size:clamp(30px,5.5vw,54px);line-height:1.06;
-    letter-spacing:-.02em;margin-top:16px}
-  .sub{color:var(--muted);max-width:60ch;margin-top:16px;font-size:clamp(15px,1.6vw,18px)}
-  .grid{display:grid;gap:18px;margin-top:44px}
-  @media(min-width:760px){.grid{grid-template-columns:1fr 1fr}}
-  .opt{display:block;background:var(--ink2);border:1px solid var(--line);border-radius:6px;
-    padding:30px;transition:border-color .18s}
-  .opt:hover{border-color:var(--gold)}
-  .opt .tag{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-  .opt.b .tag{color:var(--gold-soft)}
-  .opt h2{font-family:var(--serif);font-weight:600;font-size:26px;margin-top:10px;letter-spacing:-.01em}
-  .opt p{color:var(--muted);font-size:14.5px;margin-top:10px}
-  .opt .go{display:inline-flex;align-items:center;gap:8px;margin-top:22px;font-weight:600;font-size:15px;color:#FAFAF8}
-  .opt.b .go{color:var(--gold-soft)}
-  .go svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.8}
-  .note{color:var(--muted);font-size:13px;margin-top:36px;max-width:64ch}
-  .recommend{display:inline-block;margin-left:10px;font-size:11px;font-weight:700;letter-spacing:.08em;
-    text-transform:uppercase;color:var(--ink);background:var(--gold);padding:3px 8px;border-radius:3px;vertical-align:middle}
+  body{font-family:var(--sans);background:var(--white);color:var(--ink);-webkit-font-smoothing:antialiased;
+    line-height:1.6;padding:56px clamp(20px,5vw,48px)}
+  .wrap{max-width:1040px;margin:0 auto;width:100%}
+  .mark{font-weight:600;font-size:24px;letter-spacing:.14em;text-transform:lowercase}
+  .mark .d{color:var(--amber)}
+  .eyebrow{font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--grey);
+    margin-top:40px;display:inline-flex;align-items:center;gap:10px}
+  .eyebrow::before{content:"";width:24px;height:1px;background:var(--amber)}
+  h1{font-weight:600;font-size:clamp(30px,5vw,52px);line-height:1.05;letter-spacing:-.01em;margin-top:14px}
+  .sub{color:var(--grey);max-width:62ch;margin-top:16px;font-size:clamp(15px,1.5vw,18px)}
+  .primary{display:block;margin-top:36px;border:1px solid var(--hair);border-radius:8px;overflow:hidden;
+    transition:border-color .18s}
+  .primary:hover{border-color:var(--amber)}
+  .primary__top{background:var(--ink);color:var(--white);padding:30px clamp(22px,4vw,40px)}
+  .primary__badge{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--ink);background:var(--amber);padding:4px 10px;border-radius:3px}
+  .primary h2{font-weight:600;font-size:clamp(24px,3.5vw,32px);margin-top:14px;letter-spacing:-.01em}
+  .primary p{color:#B9B5AD;margin-top:10px;max-width:64ch;font-size:15px}
+  .primary__go{display:inline-flex;align-items:center;gap:8px;margin-top:20px;font-weight:500;color:var(--amber)}
+  .primary__foot{padding:16px clamp(22px,4vw,40px);font-size:13px;color:var(--grey);display:flex;gap:8px;flex-wrap:wrap}
+  svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+  .earlier{margin-top:40px;padding-top:28px;border-top:1px solid var(--hair)}
+  .earlier__label{font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--grey)}
+  .grid{display:grid;gap:14px;margin-top:16px}
+  @media(min-width:640px){.grid{grid-template-columns:1fr 1fr}}
+  .opt{display:block;border:1px solid var(--hair);border-radius:6px;padding:22px;transition:border-color .18s}
+  .opt:hover{border-color:var(--amber)}
+  .opt .tag{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--grey)}
+  .opt h3{font-weight:500;font-size:19px;margin-top:8px}
+  .opt p{color:var(--grey);font-size:13.5px;margin-top:8px}
+  .note{color:var(--grey);font-size:13px;margin-top:36px;max-width:66ch}
 </style>
 </head>
 <body>
 <div class="wrap">
   <span class="mark">bruz<span class="d">.</span></span>
   <span class="eyebrow">Website design review</span>
-  <h1>Two versions to compare.</h1>
-  <p class="sub">Same words, same product, same brand direction — two levels of visual craft. Open each, click through the pages, and tell us which direction feels right. Works on your phone too. Nothing here is live; images and reviews are placeholders.</p>
+  <h1>The new direction.</h1>
+  <p class="sub">Rebuilt to Suhani's v2 spec and the ORAVIO reference — airy, photography-led, Inter, white/black with a sparing amber accent. Open it, click through the pages, and tell us what to change. Works on your phone too. Images and reviews are placeholders.</p>
 
-  <div class="grid">
-    <a class="opt a" href="v1/index.html">
-      <span class="tag">Version A</span>
-      <h2>Original</h2>
-      <p>The first-pass build — correct and complete, but a plain skeleton. This is roughly what the original brief produced.</p>
-      <span class="go">Open Version A
-        <svg viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>
-      </span>
-    </a>
-    <a class="opt b" href="v2/index.html">
-      <span class="tag">Version B <span class="recommend">Polished</span></span>
-      <h2>Polished</h2>
-      <p>The upgraded execution — real hierarchy, refined detail, intentional layout. Same copy and direction, much stronger craft.</p>
-      <span class="go">Open Version B
-        <svg viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>
-      </span>
-    </a>
+  <a class="primary" href="v3/index.html">
+    <div class="primary__top">
+      <span class="primary__badge">Version C · Current</span>
+      <h2>New direction (ORAVIO-style)</h2>
+      <p>Whitespace instead of boxes, thin-line icons, centered-logo nav, subtle rings, new section order. This is the one to review.</p>
+      <span class="primary__go">Open Version C <svg viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></span>
+    </div>
+    <div class="primary__foot">Homepage · Toothbrush · Brush heads · Collections · About · FAQ</div>
+  </a>
+
+  <div class="earlier">
+    <span class="earlier__label">Earlier drafts (for reference)</span>
+    <div class="grid">
+      <a class="opt" href="v1/index.html">
+        <span class="tag">Version A</span>
+        <h3>Original</h3>
+        <p>First-pass skeleton from the original brief.</p>
+      </a>
+      <a class="opt" href="v2/index.html">
+        <span class="tag">Version B</span>
+        <h3>Polished (old direction)</h3>
+        <p>The serif/cream direction, before Suhani's ORAVIO feedback.</p>
+      </a>
+    </div>
   </div>
 
-  <p class="note">Tip: open both in separate tabs and flip between them. Placeholders in square brackets (product photos, Amazon review text) are intentional — Suhani adds the real ones later in Shopify.</p>
+  <p class="note">Placeholders in square brackets (product photos, Amazon review text) are intentional — Suhani adds the real ones later in Shopify.</p>
 </div>
 </body>
 </html>
